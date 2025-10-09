@@ -1,0 +1,16 @@
+{
+  "dateFrom": "2025-10-01",
+  "dateTo": "2025-10-31",
+  "includeShorts": true,
+  "maxResultsPerQuery": 5,
+  "startUrls": [
+    {
+      "requestsFromUrl": "https://github.com/coregentdevspace/youtube-scraper-assets/blob/main/youtube-scraper-pro-direct-url-text-file.txt"
+    }
+  ],
+  "useResidentialProxy": true,
+  "searchQueries": [],
+  "regionCode": "US",
+  "language": "en",
+  "proxyCountryCode": ""
+}
