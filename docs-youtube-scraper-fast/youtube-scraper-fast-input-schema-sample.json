@@ -1,0 +1,19 @@
+{
+  "includeShorts": false,
+  "searchQueries": [
+    "technology",
+    "programming"
+  ],
+  "startUrls": [
+    {
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    }
+  ],
+  "useResidentialProxy": true,
+  "maxResultsPerQuery": 10,
+  "regionCode": "US",
+  "language": "en",
+  "dateFrom": "",
+  "dateTo": "",
+  "proxyCountryCode": ""
+}
